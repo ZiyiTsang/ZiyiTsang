@@ -36,6 +36,7 @@ Some well-known projects:
 | Project | Organization |
 |---------|--------------|
 | [AReaL](https://github.com/inclusionAI/AReaL) | InclusionAI |
+| [RL-Kernel](https://github.com/inclusionAI/AReaL) | RL-Align |
 | [LLaMA-Factory](https://github.com/inclusionAI/AReaL) | hiyouga |
 | [mne-python](https://github.com/mne-tools/mne-python) | MNE-tools |
 | [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit) | DAMO-academic |
